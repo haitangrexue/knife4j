@@ -1,0 +1,29 @@
+server:
+  port: 8280
+  servlet:
+    context-path: /knife4j
+
+spring:
+  application:
+    name: knife4j-server
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+  web:
+    resources:
+      add-mappings: false   #关闭静态资源映射
+
+#knife4j environment
+knife4j:
+  production: false   #是否开启生产环境保护策略
+  enable: true        #是否开启Knife4j增强模式
+  basic:
+    enable: true     #开启鉴权
+    username: root
+    password: root
+  setting:
+    swaggerModelName: 数据模型    #模型管理名称
+    enableDocumentManage: true  #开启 文档管理
+    enableFooter: false         #是否展示默认footer
+    enableFooterCustom: true    #是否自定义footer内容
+    footerCustomContent: Copyright@2025   #footer自定义内容
